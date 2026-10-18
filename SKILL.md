@@ -1,6 +1,6 @@
 ---
 name: scientific-writing
-description: Standards, rules, and editorial workflow for Russian scientific prose, typography, citations, bibliography, paper architecture, and presentations. Use when writing, editing, reviewing, or structuring scientific papers, dissertation chapters, literature reviews, abstracts, or slide decks.
+description: Standards and editorial workflow for Russian scientific prose — typography, citations, bibliography, argumentation, paper architecture, and presentations. Use this skill when writing, editing, reviewing, or structuring papers, dissertation chapters, literature reviews, abstracts, figure and table captions, or slide decks — even if the user only asks to check a paragraph, make the style scientific, tidy the reference list, or format a table. Trigger when editing mixes with formatting or citation questions. Not for code documentation, marketing copy, or English-language prose.
 ---
 
 # Russian Scientific Writing and Editorial Standards
@@ -18,7 +18,7 @@ Use this skill when:
 
 ## Editorial Audit Workflow
 
-1. **Facts & Verification (`SOUL.md`, Rule 6):** Verify citations, numerical data, chemical formulas, and primary sources.
+1. **Facts & Verification:** Verify citations, numerical data, chemical formulas, and primary sources.
 2. **Operational Clarity:** Ensure every sentence names concrete entities, parameters, conditions, and measurable observations. Eliminate passive and bloated constructions.
 3. **Argument Progression:** Ensure clear logical transition between paragraphs; eliminate circular reasoning.
 4. **Structural Coherence:** Consult the relevant section guide in `references/` for standard elements and genre conventions.
