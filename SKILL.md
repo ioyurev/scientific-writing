@@ -1,20 +1,28 @@
 ---
 name: scientific-writing
 description: Standards and editorial workflow for Russian scientific prose — typography, citations, bibliography, argumentation, paper architecture, and presentations. Use this skill when writing, editing, reviewing, or structuring papers, dissertation chapters, literature reviews, abstracts, figure and table captions, or slide decks — even if the user only asks to check a paragraph, make the style scientific, tidy the reference list, or format a table. Trigger when editing mixes with formatting or citation questions. Not for code documentation, marketing copy, or English-language prose.
+metadata:
+  optional-references:
+    "Диссертация: архитектура, элементы и ГОСТ":
+      - references/dissertation-architecture.md
+      - references/dissertation-elements.md
+      - references/gost-dissertation.md
+      - references/publication-requirements.md
+      - references/publications-mapping.md
+      - references/figure-captions.md
+    "Автореферат: структура и вёрстка А5":
+      - references/autoref-general-characteristics.md
+      - references/autoref-main-content.md
+      - references/autoref-conclusions.md
+      - references/autoreferat-center-spread.md
+      - references/autoreferat-formatting.md
+    "Доклад на защите":
+      - references/defense-presentation.md
+    "Отзыв на автореферат":
+      - references/autoreferat-review.md
 ---
 
 # Russian Scientific Writing and Editorial Standards
-
-This skill provides comprehensive normative guidelines, stylistic rules, structural architecture, and an editorial audit checklist for Russian academic prose and technical publications.
-
-## When to use
-
-Use this skill when:
-- Drafting, editing, or proofreading scientific papers, monographs, dissertation chapters, or conference abstracts.
-- Verifying citation mechanics, bibliography formatting, and handling special citation cases (patents, datasets, archives).
-- Structuring scientific works: introduction, literature review, methodology, results, discussion, conclusion, and appendices.
-- Preparing scientific talks, presentations, and slide decks.
-- Performing editorial audits on academic prose (verifying factual accuracy, operational clarity, and eliminating pseudo-academic filler).
 
 ## Editorial Audit Workflow
 
@@ -25,17 +33,30 @@ Use this skill when:
 
 ## Reference Documentation (Load on demand)
 
-| Topic | Reference File |
-|-------|----------------|
-| Academic prose style & editorial audit | `references/writing-style-ru.md` |
-| Typography, quotes, dashes, formulas, and units | `references/formatting-policy.md` |
-| Bibliography policy & standard citations | `references/bibliography-policy.md` |
-| Special citation cases (patents, data, figures) | `references/bibliography-special-cases.md` |
-| Scientific work overall architecture | `references/scientific-work-architecture.md` |
-| Introduction section architecture | `references/scientific-work-introduction.md` |
-| Literature review section architecture | `references/scientific-work-literature-review.md` |
-| Methods section architecture | `references/scientific-work-methods.md` |
-| Results section architecture | `references/scientific-work-results.md` |
-| Conclusion section architecture | `references/scientific-work-conclusion.md` |
-| Appendices and supplementary materials | `references/scientific-work-appendices.md` |
-| Scientific talks and presentation slides | `references/scientific-talk.md` |
+| Topic | Reference File | When to load |
+|-------|----------------|--------------|
+| Prose style & audit | `references/writing-style-ru.md` | Drafting/editing Russian prose, style audit |
+| Formatting policy | `references/formatting-policy.md` | Bold/italic/lists rules, pseudo-headings |
+| Bibliography policy | `references/bibliography-policy.md` | Citations, DOI checks, source attribution |
+| Special citations | `references/bibliography-special-cases.md` | Patents, software, reusing own figures |
+| Work architecture | `references/scientific-work-architecture.md` | Overall structure, proof chain, section links |
+| Introduction | `references/scientific-work-introduction.md` | Relevance, goal, tasks, novelty, significance |
+| Literature review | `references/scientific-work-literature-review.md` | Grouping sources, proving the research gap |
+| Methods | `references/scientific-work-methods.md` | Metrology, reproducibility, model validation |
+| Results & discussion | `references/scientific-work-results.md` | Presenting data, mechanisms, literature match |
+| Conclusion | `references/scientific-work-conclusion.md` | Task outcomes, limitations, perspectives |
+| Appendices | `references/scientific-work-appendices.md` | Supplementary series, self-contained captions |
+| Scientific talk | `references/scientific-talk.md` | Slide decks, talk script, visual clarity |
+| Dissertation architecture | `references/dissertation-architecture.md` | Dissertation rubrication, proof chain, links to defenses |
+| Dissertation elements | `references/dissertation-elements.md` | Defense propositions, introduction rubrics, implementation acts |
+| GOST dissertation | `references/gost-dissertation.md` | GOST R 7.0.11-2011 layout, headings, page numbering |
+| Publication requirements | `references/publication-requirements.md` | VAK/Scopus requirements, patents, self-citation rules |
+| Publications mapping | `references/publications-mapping.md` | Explicit mapping of results and defense propositions to papers |
+| Figure captions | `references/figure-captions.md` | GOST figure captions structure, explications, domain specifics |
+| Autoreferat general | `references/autoref-general-characteristics.md` | Autoreferat passport section compression and rubrics |
+| Autoreferat main content | `references/autoref-main-content.md` | Chapter-by-chapter results summary in an autoreferat |
+| Autoreferat conclusions | `references/autoref-conclusions.md` | Compressing dissertation conclusions for an autoreferat |
+| Autoreferat center spread | `references/autoreferat-center-spread.md` | Placing key graphics and tables on the center spread (pp. 12–13) |
+| Autoreferat A5 formatting | `references/autoreferat-formatting.md` | A5 booklet constraints, page multiples of 4, preflight checks |
+| Defense presentation | `references/defense-presentation.md` | Defense slide map tied to propositions, oral attribution |
+| Autoreferat review | `references/autoreferat-review.md` | Drafting or verifying a review on an autoreferat |
