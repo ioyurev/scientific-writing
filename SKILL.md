@@ -1,6 +1,6 @@
 ---
 name: scientific-writing
-description: Standards and editorial workflow for Russian scientific prose — typography, citations, bibliography, argumentation, paper architecture, and presentations. Use this skill when writing, editing, reviewing, or structuring papers, dissertation chapters, literature reviews, abstracts, figure and table captions, or slide decks — even if the user only asks to check a paragraph, make the style scientific, tidy the reference list, or format a table. Trigger when editing mixes with formatting or citation questions. Not for code documentation, marketing copy, or English-language prose.
+description: Standards and editorial workflow for Russian scientific prose — typography, citations, bibliography, argumentation, paper architecture, peer-review rebuttals, and presentations. Use this skill when writing, editing, reviewing, or structuring papers, dissertation chapters, literature reviews, abstracts, figure and table captions, responses to reviewers, or slide decks — even if the user only asks to check a paragraph, make the style scientific, tidy the reference list, format a table, or analyze a referee report. Trigger when editing mixes with formatting or citation questions. Not for code documentation, marketing copy, or English-language prose.
 metadata:
   optional-references:
     "Диссертация: архитектура, элементы и ГОСТ":
@@ -20,6 +20,8 @@ metadata:
       - references/defense-presentation.md
     "Отзыв на автореферат":
       - references/autoreferat-review.md
+    "Рецензии и ответы рецензентам":
+      - references/peer-review-rebuttal.md
 ---
 
 # Russian Scientific Writing and Editorial Standards
@@ -60,3 +62,4 @@ metadata:
 | Autoreferat A5 formatting | `references/autoreferat-formatting.md` | A5 booklet constraints, page multiples of 4, preflight checks |
 | Defense presentation | `references/defense-presentation.md` | Defense slide map tied to propositions, oral attribution |
 | Autoreferat review | `references/autoreferat-review.md` | Drafting or verifying a review on an autoreferat |
+| Peer-review rebuttal | `references/peer-review-rebuttal.md` | Analyzing external reviews/critique and drafting point-by-point responses |
