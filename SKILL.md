@@ -3,25 +3,40 @@ name: scientific-writing
 description: Standards and editorial workflow for Russian scientific prose — typography, citations, bibliography, argumentation, paper architecture, peer-review rebuttals, and presentations. Use this skill when writing, editing, reviewing, or structuring papers, dissertation chapters, literature reviews, abstracts, figure and table captions, responses to reviewers, or slide decks — even if the user only asks to check a paragraph, make the style scientific, tidy the reference list, format a table, or analyze a referee report. Trigger when editing mixes with formatting or citation questions. Not for code documentation, marketing copy, or English-language prose.
 metadata:
   context-categories: |
-    "Диссертация: архитектура, элементы и ГОСТ":
-      - references/dissertation-architecture.md
-      - references/dissertation-elements.md
-      - references/gost-dissertation.md
-      - references/publication-requirements.md
-      - references/publications-mapping.md
-      - references/figure-captions.md
-    "Автореферат: структура и вёрстка А5":
-      - references/autoref-general-characteristics.md
-      - references/autoref-main-content.md
-      - references/autoref-conclusions.md
-      - references/autoreferat-center-spread.md
-      - references/autoreferat-formatting.md
-    "Доклад на защите":
-      - references/defense-presentation.md
-    "Отзыв на автореферат":
-      - references/autoreferat-review.md
-    "Рецензии и ответы рецензентам":
-      - references/peer-review-rebuttal.md
+    dissertation:
+      title: "Диссертация: архитектура, элементы и ГОСТ"
+      description: "Архитектура диссертации, обязательные элементы, оформление по ГОСТ, требования к публикациям и подписи рисунков"
+      patterns:
+        - references/dissertation-architecture.md
+        - references/dissertation-elements.md
+        - references/gost-dissertation.md
+        - references/publication-requirements.md
+        - references/publications-mapping.md
+        - references/figure-captions.md
+    autoreferat:
+      title: "Автореферат: структура и вёрстка А5"
+      description: "Структура общей характеристики, основного содержания и выводов автореферата, разворот и вёрстка А5"
+      patterns:
+        - references/autoref-general-characteristics.md
+        - references/autoref-main-content.md
+        - references/autoref-conclusions.md
+        - references/autoreferat-center-spread.md
+        - references/autoreferat-formatting.md
+    defense-talk:
+      title: "Доклад на защите"
+      description: "Подготовка презентации и текста доклада на защите диссертации"
+      patterns:
+        - references/defense-presentation.md
+    autoreferat-review:
+      title: "Отзыв на автореферат"
+      description: "Структура и формулировки отзыва на автореферат диссертации"
+      patterns:
+        - references/autoreferat-review.md
+    peer-review:
+      title: "Рецензии и ответы рецензентам"
+      description: "Разбор замечаний рецензентов и подготовка аргументированных ответов"
+      patterns:
+        - references/peer-review-rebuttal.md
 ---
 
 # Russian Scientific Writing and Editorial Standards
